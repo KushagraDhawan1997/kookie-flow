@@ -479,14 +479,21 @@ export function TextEntities({ onEntitiesChange }: TextEntitiesProps) {
   // Don't render if font not loaded
   if (!regularFont) return null;
 
+  // Don't mount meshes until atlas textures are available.
+  // Measurement still works with metrics-only fonts; rendering waits for CDN load.
+  const regularReady = regularFont.texture !== null;
+  const semiboldReady = semiboldFont?.texture !== null;
+
   return (
     <>
-      <TextEntityWeightMesh
-        fontData={regularFont}
-        entriesRef={regularEntriesRef}
-        storeRef={storeRef}
-      />
-      {semiboldFont && hasSemiboldEntries && (
+      {regularReady && (
+        <TextEntityWeightMesh
+          fontData={regularFont}
+          entriesRef={regularEntriesRef}
+          storeRef={storeRef}
+        />
+      )}
+      {semiboldReady && semiboldFont && hasSemiboldEntries && (
         <TextEntityWeightMesh
           fontData={semiboldFont}
           entriesRef={semiboldEntriesRef}

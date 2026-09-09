@@ -602,13 +602,20 @@ export function MultiWeightTextRenderer({
     return null;
   }
 
+  // Don't mount meshes until atlas textures are available.
+  // Labels won't render during the metrics-only phase (before CDN atlas loads).
+  const regularReady = regularFont.texture !== null;
+  const semiboldReady = semiboldFont?.texture !== null;
+
   return (
     <>
-      <TextWeightRenderer
-        fontData={regularFont}
-        entriesRef={regularEntriesRef}
-      />
-      {semiboldFont && hasSemiboldEntries && (
+      {regularReady && (
+        <TextWeightRenderer
+          fontData={regularFont}
+          entriesRef={regularEntriesRef}
+        />
+      )}
+      {semiboldReady && semiboldFont && hasSemiboldEntries && (
         <TextWeightRenderer
           fontData={semiboldFont}
           entriesRef={semiboldEntriesRef}

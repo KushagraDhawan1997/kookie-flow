@@ -117,6 +117,7 @@ export const KookieFlow = forwardRef<KookieFlowInstance, KookieFlowProps>(functi
     showStats = false,
     textRenderMode = 'dom',
     font = 'google-sans',
+    fontBaseUrl,
     scaleTextWithZoom = false,
     showSocketLabels = true,
     showEdgeLabels = true,
@@ -158,7 +159,7 @@ export const KookieFlow = forwardRef<KookieFlowInstance, KookieFlowProps>(functi
         accentHeader={accentHeader}
         entityStyle={entityStyle}
       >
-        <FontProvider font={font}>
+        <FontProvider font={font} fontBaseUrl={fontBaseUrl}>
           <ThemedFlowContainer
             ref={ref}
             entities={entities}

@@ -837,6 +837,12 @@ export interface KookieFlowProps {
    * Default: 'google-sans'
    */
   font?: FontPreset | FontConfig;
+  /**
+   * Base URL for CDN-hosted MSDF font assets (metrics JSON + atlas PNG).
+   * Default: jsdelivr CDN pointing to this package's fonts/ directory.
+   * Override for self-hosted or offline environments.
+   */
+  fontBaseUrl?: string;
   /** Scale text with zoom (true = text scales, false = text stays crisp). Default: false. Only applies to DOM mode. */
   scaleTextWithZoom?: boolean;
   /** Show socket labels next to sockets. Default: true */

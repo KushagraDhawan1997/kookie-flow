@@ -30,6 +30,8 @@ Architecture note: Text, Image, Video, and Mesh follow a "standalone vs. embedde
 | `text-cursor-layout.ts` | Character position mapping, hit testing, cursor geometry |
 | `text-layout.ts` | MSDF glyph positioning, text measurement, word wrap |
 | `text-texture.ts` | Text style resolution, auto-height calculation |
+| `font-defaults.ts` | CDN base URL, embedded ASCII-only metrics for instant measurement |
+| `font-defaults.generated.ts` | Auto-generated ASCII metrics (from `scripts/generate-embedded-metrics.js`) |
 
 ---
 
@@ -125,6 +127,18 @@ Architecture note: Text, Image, Video, and Mesh follow a "standalone vs. embedde
 - Mode-aware dimension logic in text-entities.tsx useFrame
 - `sizingMode` segmented control in toolbar
 - `applyEntityChanges` auto-derives `resizable` from `sizingMode`
+
+### 10K: CDN Font Loading ✅
+
+- **Problem:** `embedded-font.ts` was 656 KB (base64 atlas PNGs + full JSON metrics). `fonts/` shipped 3.3 MB of TTFs never used at runtime.
+- **Solution:** Two-phase font loading:
+  - **Phase 1 (sync):** ASCII-only embedded metrics (~27 KB) for instant text measurement
+  - **Phase 2 (async):** Full metrics JSON + atlas PNG fetched from CDN (jsdelivr)
+- `fontBaseUrl` prop on `<KookieFlow>` for self-hosted/offline override
+- Renderers guard `texture !== null` — meshes don't mount until atlas loads
+- `generate-embedded-metrics.js` script strips full metrics to ASCII subset
+- `fonts/` cleaned to 4 files (554 KB): 2 JSON metrics + 2 MSDF atlas PNGs
+- Deleted `embedded-font.ts`, TTFs, duplicate PNGs, unused Roboto files
 
 ---
 
