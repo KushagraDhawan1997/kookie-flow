@@ -13,7 +13,7 @@
     "@hugeicons/react": "^1.1.10",
     "@kushagradhawan/kookie-flow-react": "workspace:*",
     "@kushagradhawan/kookie-flow-skin": "workspace:*",
-    "@kushagradhawan/kookie-ui-react": "file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz",
+    "@kushagradhawan/kookie-ui-react": "file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz",
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@next/mdx": "^16.4.2",

@@ -200,8 +200,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/kookie-flow-skin
       '@kushagradhawan/kookie-ui-react':
-        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz
-        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz
+        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@mdx-js/loader':
         specifier: ^3.1.1
         version: 3.1.1
@@ -291,8 +291,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/kookie-flow-skin
       '@kushagradhawan/kookie-ui-react':
-        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz
-        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz
+        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@react-three/drei':
         specifier: ^10.7.8
         version: 10.7.8(@react-three/fiber@9.7.0(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(three@0.186.0))(@types/react@19.2.18)(@types/three@0.186.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(three@0.186.0)
@@ -366,7 +366,7 @@ importers:
         version: 26.5.1
       tsup:
         specifier: ^8.3.0
-        version: 8.5.1(jiti@2.6.1)(tsx@4.23.13)(typescript@6.0.3)
+        version: 8.5.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -389,8 +389,8 @@ importers:
         specifier: workspace:*
         version: link:../kookie-flow-webgl
       '@kushagradhawan/kookie-ui-react':
-        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz
-        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz
+        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@react-three/drei':
         specifier: ^10.7.8
         version: 10.7.8(@react-three/fiber@9.7.0(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(three@0.186.0))(@types/react@19.2.18)(@types/three@0.186.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)(three@0.186.0)
@@ -472,7 +472,7 @@ importers:
         version: 19.2.8(react@19.2.8)
       tsup:
         specifier: ^8.3.0
-        version: 8.5.1(jiti@2.6.1)(tsx@4.23.13)(typescript@6.0.3)
+        version: 8.5.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -487,8 +487,8 @@ importers:
         version: link:../kookie-flow-webgl
     devDependencies:
       '@kushagradhawan/kookie-ui-react':
-        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz
-        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: file:../../vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz
+        version: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@types/node':
         specifier: ^26.5.1
         version: 26.5.1
@@ -512,7 +512,7 @@ importers:
         version: 0.186.0
       tsup:
         specifier: ^8.3.0
-        version: 8.5.1(jiti@2.6.1)(tsx@4.23.13)(typescript@6.0.3)
+        version: 8.5.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -576,7 +576,7 @@ importers:
         version: 0.186.0
       tsup:
         specifier: ^8.3.0
-        version: 8.5.1(jiti@2.6.1)(tsx@4.23.13)(typescript@6.0.3)
+        version: 8.5.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -1646,9 +1646,9 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kushagradhawan/kookie-ui-react@file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz':
-    resolution: {integrity: sha512-UsKuEsDXSLk+YNJdKmyOD1WHYkTIdKHA8nHy9MOh7F/1LIzrvQEHPNwblhecTaMJmVbAN1ZhoIsaMdJVBf84Zg==, tarball: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz}
-    version: 0.0.0-flow.5
+  '@kushagradhawan/kookie-ui-react@file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz':
+    resolution: {integrity: sha512-DRrodRKfJpoI5ec/pHqqEIDs8zK/uLd1vMqTnnEMPh4FKBxM7C3XO1VylLdC4tnYxBPswIHVtrw+9KtGfaDRIQ==, tarball: file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz}
+    version: 0.0.0-flow.6
     hasBin: true
     peerDependencies:
       react: ^19.2.0
@@ -5144,7 +5144,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kushagradhawan/kookie-ui-react@file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@kushagradhawan/kookie-ui-react@file:vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@base-ui/react': 1.7.0(@types/react@19.2.18)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@shadcn/react': 0.3.1(@types/react@19.2.18)(react@19.2.8)
@@ -7158,11 +7158,12 @@ snapshots:
 
   poly-decomp@0.3.0: {}
 
-  postcss-load-config@6.0.1(jiti@2.6.1)(tsx@4.23.13):
+  postcss-load-config@6.0.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13):
     dependencies:
       lilconfig: 3.1.3
     optionalDependencies:
       jiti: 2.6.1
+      postcss: 8.5.32
       tsx: 4.23.13
 
   postcss@8.5.23:
@@ -7686,7 +7687,7 @@ snapshots:
 
   tslib@2.8.1: {}
 
-  tsup@8.5.1(jiti@2.6.1)(tsx@4.23.13)(typescript@6.0.3):
+  tsup@8.5.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)(typescript@6.0.3):
     dependencies:
       bundle-require: 5.1.0(esbuild@0.27.2)
       cac: 6.7.14
@@ -7697,7 +7698,7 @@ snapshots:
       fix-dts-default-cjs-exports: 1.0.1
       joycon: 3.1.1
       picocolors: 1.1.1
-      postcss-load-config: 6.0.1(jiti@2.6.1)(tsx@4.23.13)
+      postcss-load-config: 6.0.1(jiti@2.6.1)(postcss@8.5.32)(tsx@4.23.13)
       resolve-from: 5.0.0
       rollup: 4.68.2
       source-map: 0.7.6
@@ -7706,6 +7707,7 @@ snapshots:
       tinyglobby: 0.2.15
       tree-kill: 1.2.2
     optionalDependencies:
+      postcss: 8.5.32
       typescript: 6.0.3
     transitivePeerDependencies:
       - jiti

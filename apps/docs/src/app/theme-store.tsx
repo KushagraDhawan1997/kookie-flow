@@ -111,7 +111,7 @@ export function useThemeChoice(): ThemeChoice {
 export function DocsTheme({ children }: { children: React.ReactNode }) {
   const choice = useThemeChoice();
   return (
-    <Theme appearance="inherit" {...choice}>
+    <Theme appearance="inherit" accent="pink" {...choice}>
       {children}
     </Theme>
   );

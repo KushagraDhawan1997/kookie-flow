@@ -161,7 +161,7 @@ try {
   const dependencies = {
     ...tarballs,
     '@kushagradhawan/kookie-ui-react':
-      'file:' + join(root, 'vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.5.tgz'),
+      'file:' + join(root, 'vendor/kushagradhawan-kookie-ui-react-0.0.0-flow.6.tgz'),
   };
   for (const peer of Object.keys({
     ...manifests.webgl.peerDependencies,
